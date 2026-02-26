@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Kirills 👋
 
-<!--
-**k1t-nash/k1t-nash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Procurement Director & Tech Innovator | Bridging Hardware & Software**
 
-Here are some ideas to get you started:
+I am an Operational Director specializing in Security Systems & Supply Chain. Beyond management, I am passionate about **Computer Vision** and **AI Automation**. I build functional tools to solve real-world business problems in the security industry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I do
+* **Hardware:** Sourcing & Distribution of CCTV/Security Systems (Ajax, Provision-ISR, etc.).
+* **Software R&D:** Developing AI-augmented tools for traffic analytics and security automation using **Python** & **LLMs**.
+* **Focus:** Turning business requirements into working Proof of Concepts (PoC).
+
+### 🛠️ Tech Stack & Tools
+* **Languages:** Python (AI-Assisted Development)
+* **Computer Vision:** YOLOv8, OpenCV
+* **AI Tools:** LLMs for Code Generation & Architecture
+* **Hardware:** NVIDIA RTX Series (CUDA optimization)
+
+---
+*Open to networking with Tech Leads and CV Engineers.*
+[Connect with me on LinkedIn](https://www.linkedin.com/in/kirills-kirillovs-7b0b783a1/)
