@@ -10,7 +10,7 @@ I am an Operational Director specializing in Security Systems & Supply Chain. Be
 * **Focus:** Turning business requirements into working Proof of Concepts (PoC).
 
 ### 🛠️ Tech Stack & Tools
-* **Languages:** Python (AI-Assisted Development)
+* **Languages:** Python
 * **Computer Vision:** YOLOv8, OpenCV
 * **AI Tools:** LLMs for Code Generation & Architecture
 * **Hardware:** NVIDIA RTX Series (CUDA optimization)
